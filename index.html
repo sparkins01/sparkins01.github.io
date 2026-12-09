@@ -23,6 +23,25 @@ title: About
   </div>
 </section>
 
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% for ad in site.data.phd_adverts %}
+  {% assign closes = ad.closes | date: "%Y-%m-%d" %}
+  {% if ad.closes == nil or closes >= today %}
+  <aside class="phd-advert" aria-label="PhD opportunity">
+    <p class="phd-advert-label">PhD opportunity: applications open</p>
+    <h2 class="phd-advert-title"><a href="{{ ad.url }}">{{ ad.title }}</a></h2>
+    {% if ad.summary %}<p>{{ ad.summary }}</p>{% endif %}
+    {% if ad.funding or ad.closes %}
+    <p class="phd-advert-meta">
+      {% if ad.funding %}<span>{{ ad.funding }}</span>{% endif %}
+      {% if ad.closes %}<span>Closing date: {{ ad.closes | date: "%-d %B %Y" }}</span>{% endif %}
+    </p>
+    {% endif %}
+    <a class="phd-advert-button" href="{{ ad.url }}">View the advert and apply</a>
+  </aside>
+  {% endif %}
+{% endfor %}
+
 <h2>Biography</h2>
 <p>
   Simon Parkinson is Professor of Cyber Security at Manchester Metropolitan University. His expertise

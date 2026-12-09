@@ -1,0 +1,6 @@
+# Live PhD adverts shown at the top of the About page.
+# Add `closes: YYYY-MM-DD` to hide an advert automatically after its closing date
+# (the site rebuilds on every push, so it disappears at the first rebuild after that date).
+# Optional fields: funding, closes, summary.
+- title: Auditing Access Control in Agentic Systems
+  url: https://www.findaphd.com/phds/project/auditing-access-control-in-agentic-systems/?p203873

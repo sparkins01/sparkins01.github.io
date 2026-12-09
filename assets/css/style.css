@@ -276,3 +276,30 @@ h3 { font-size: 1rem; margin: 1.2rem 0 .5rem; }
 .profile { grid-template-columns: 160px 1fr; align-items: center; }
 .profile-photo, .profile-monogram { width: 160px; height: 160px; }
 .contact-links { margin-bottom: 0; }
+
+/* PhD advert callout on the About page */
+.phd-advert {
+  margin: 1.8rem 0 .5rem; padding: 1.1rem 1.3rem;
+  background: var(--accent-soft); border: 1px solid var(--accent); border-left-width: 5px;
+  border-radius: 10px;
+}
+.phd-advert-label {
+  margin: 0 0 .25rem; font-size: .78rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent);
+}
+.phd-advert-title { margin: 0 0 .5rem; padding: 0; border: 0; font-size: 1.35rem; }
+.phd-advert-title a { color: var(--text); text-decoration: none; }
+.phd-advert-title a:hover { text-decoration: underline; }
+.phd-advert p { margin: 0 0 .6rem; }
+.phd-advert-meta { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; color: var(--muted); font-size: .92rem; }
+.phd-advert-button {
+  display: inline-block; margin-top: .2rem; padding: .5rem 1rem; border-radius: 8px;
+  background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none;
+}
+.phd-advert-button:hover { opacity: .9; }
+
+/* Stack the profile photo above the name on phones (overrides the compact profile rules above) */
+@media (max-width: 640px) {
+  .profile { grid-template-columns: 1fr; gap: 1rem; }
+  .profile-photo, .profile-monogram { width: 120px; height: 120px; }
+}
