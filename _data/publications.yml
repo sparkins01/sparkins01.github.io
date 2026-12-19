@@ -377,21 +377,6 @@
   year: 2026
   month: 1
 - type: Preprints
-  title: 'A Cyber Squawk: On Repurposing an Existing Signalling Primitive for Cyber-incident Response'
-  authors:
-  - Scott Fenn
-  - Simon Parkinson
-  venue: Preprint
-  year: 2026
-- type: Preprints
-  title: A structured event logging framework for language model assisted security event analysis
-  authors:
-  - Siraaj Akhtar
-  - Saad Khan
-  - Simon Parkinson
-  venue: Preprint
-  year: 2026
-- type: Preprints
   title: A Systematic Review of Auditing Agent Authority
   authors:
   - Simon Parkinson
@@ -408,14 +393,6 @@
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6353858
   year: 2026
   doi: 10.2139/ssrn.6353858
-- type: Preprints
-  title: 'Cybersecurity Awareness and Training Needs Among Commercial Aircrew: An Exploratory Study'
-  authors:
-  - Scott Fenn
-  - Simon Parkinson
-  - Paloma Liu
-  venue: Preprint
-  year: 2026
 - type: Preprints
   title: Enhancing Face Presentation Attack Detection Using Angular Loss
   authors:
@@ -449,13 +426,6 @@
   pages: '156'
   year: 2026
   doi: 10.3390/smartcities9090156
-- type: Preprints
-  title: Nothing to declare? Assessing Privacy Transparency in Airline Android Apps
-  authors:
-  - Scott Fenn
-  - Simon Parkinson
-  venue: Preprint
-  year: 2026
 - type: Journal Articles
   title: Parameter-Efficient Domain Adaption for CSI Crowd-Counting via Self-Supervised Learning with Adapter Modules
   authors:
@@ -489,13 +459,6 @@
   year: 2026
   doi: 10.1016/j.ins.2026.124501
   volume: '767'
-- type: Preprints
-  title: What is Aviation Cybersecurity? Towards an Operationally Bounded Definition for Manned Civil Aviation
-  authors:
-  - Scott Fenn
-  - Simon Parkinson
-  venue: Preprint
-  year: 2026
 - type: Preprints
   title: 'Wi-Fi Channel State Information for Biometric Security: A Systematic Review'
   authors:
