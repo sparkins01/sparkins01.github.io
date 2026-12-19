@@ -242,3 +242,45 @@
   venue: SSRN preprint 7789338
   year: 2026
   doi: 10.2139/ssrn.7789338
+
+- type: Preprints
+  title: A structured event logging framework for language model assisted security event analysis
+  authors:
+  - Siraaj Akhtar
+  - Saad Khan
+  - Simon Parkinson
+  venue: Preprint
+  year: 2026
+
+- type: Preprints
+  title: 'Cybersecurity Awareness and Training Needs Among Commercial Aircrew: An Exploratory Study'
+  authors:
+  - Scott Fenn
+  - Simon Parkinson
+  - Paloma Liu
+  venue: Preprint
+  year: 2026
+
+- type: Preprints
+  title: 'A Cyber Squawk: On Repurposing an Existing Signalling Primitive for Cyber-incident Response'
+  authors:
+  - Scott Fenn
+  - Simon Parkinson
+  venue: Preprint
+  year: 2026
+
+- type: Preprints
+  title: Nothing to declare? Assessing Privacy Transparency in Airline Android Apps
+  authors:
+  - Scott Fenn
+  - Simon Parkinson
+  venue: Preprint
+  year: 2026
+
+- type: Preprints
+  title: What is Aviation Cybersecurity? Towards an Operationally Bounded Definition for Manned Civil Aviation
+  authors:
+  - Scott Fenn
+  - Simon Parkinson
+  venue: Preprint
+  year: 2026
