@@ -72,6 +72,8 @@
   venue: Array
   pages: '101355'
   year: 2026
+  volume: '32'
+  doi: 10.1016/j.array.2026.101355
 
 - type: Journal Articles
   title: 'HuddsTrafficFL: A benchmark testbed and dataset for Byzantine-robust federated learning in urban traffic systems'
@@ -79,6 +81,8 @@
   venue: Knowledge-Based Systems
   pages: '117003'
   year: 2026
+  volume: '352'
+  doi: 10.1016/j.knosys.2026.117003
 
 - type: Journal Articles
   title: 'TRDL: Temporal reference deviation learning for malicious client detection and byzantine-resilient federated aggregation under non-IID environments'
@@ -86,6 +90,8 @@
   venue: Information Sciences
   pages: '124501'
   year: 2026
+  volume: '767'
+  doi: 10.1016/j.ins.2026.124501
 
 - type: Journal Articles
   title: 'Impacts of Increasing Autonomous Vehicle Penetration on Urban Traffic Performance: A Multi-City Simulation Study'
@@ -95,6 +101,7 @@
   number: '9'
   pages: '156'
   year: 2026
+  doi: 10.3390/smartcities9090156
 
 - type: Preprints
   title: Towards Elastic Least Privilege for Agent Planning
@@ -135,6 +142,7 @@
   url: https://arxiv.org/abs/2605.06330
   year: 2026
   month: 5
+  doi: 10.48550/arXiv.2605.06330
 
 - type: Preprints
   title: 'Why Commodity WiFi Sensors Fail at Multi-Person Gait Identification: A Systematic Analysis Using ESP32'
@@ -150,6 +158,7 @@
   venue: SSRN preprint 6075863
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6075863
   year: 2026
+  doi: 10.2139/ssrn.6075863
 
 - type: Preprints
   title: Asymmetric Angular Margin Learning for Open-Set Face Presentation Attack Detection
@@ -157,9 +166,79 @@
   venue: SSRN preprint 6353858
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6353858
   year: 2026
+  doi: 10.2139/ssrn.6353858
 
 - type: Preprints
   title: 'Evaluating prompt engineering for event log parsing with large language models: A comparative study'
   authors: [Siraaj Akhtar, Saad Khan, Simon Parkinson]
   venue: TechRxiv preprint
   year: 2025
+  doi: 10.36227/techrxiv.176110241.15526727/v1
+
+# Added from ORCID export (Dec 2026)
+
+- type: Conference Papers
+  title: 'Multi-stage Retrieval for Operational Technology Cybersecurity Compliance Using Large Language Models: A Railway Case Study'
+  authors:
+  - Regan Bolton
+  - Mohammadreza Sheikhfathollahi
+  - Simon Parkinson
+  - Dan Basher
+  - Howard Parkinson
+  venue: Communications in Computer and Information Science
+  year: 2027
+  month: 1
+  volume: '2972'
+  pages: 178–192
+  publisher: Springer
+  doi: 10.1007/978-3-032-28469-3_12
+
+- type: Conference Papers
+  title: Applying the New IEC 63452 OT Railway Cybersecurity Standard to Operators and System Integrators
+  authors:
+  - Howard Parkinson
+  - Dan Basher
+  - Gary Bamford
+  - Simon Parkinson
+  - Josh Murray
+  venue: 'Civil-Comp Conferences (Seventh International Conference on Railway Technology: Research, Development and Maintenance)'
+  year: 2026
+  month: 8
+  volume: '15'
+  pages: 1–15
+  publisher: Civil-Comp Press
+  doi: 10.4203/ccc.15.20.2
+
+- type: Conference Papers
+  title: 'CyRail: Enhancing Cybersecurity in Railway Operational Technology Through an Innovative Software Assistant'
+  authors:
+  - Regan Bolton
+  - Dan Basher
+  - Simon Parkinson
+  - Howard Parkinson
+  venue: 'Civil-Comp Conferences (Sixth International Conference on Railway Technology: Research, Development and Maintenance)'
+  year: 2024
+  month: 9
+  volume: '7'
+  pages: 1–17
+  publisher: Civil-Comp Press
+  doi: 10.4203/ccc.7.23.4
+
+- type: Preprints
+  title: A Systematic Review of Auditing Agent Authority
+  authors:
+  - Simon Parkinson
+  venue: SSRN preprint 7773764
+  year: 2026
+  doi: 10.2139/ssrn.7773764
+
+- type: Preprints
+  title: 'Wi-Fi Channel State Information for Biometric Security: A Systematic Review'
+  authors:
+  - Simon Parkinson
+  - Saad Khan
+  - Ha Hoang
+  - Emad Alsusa
+  venue: SSRN preprint 7789338
+  year: 2026
+  doi: 10.2139/ssrn.7789338
