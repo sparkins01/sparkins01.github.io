@@ -1,0 +1,51 @@
+---
+layout: default
+---
+{%- assign pdf_path = page.url | append: page.pdf -%}
+{%- assign pdf_file = site.static_files | where: "path", pdf_path | first -%}
+<article class="paper">
+  <p class="paper-authors">{% for au in page.authors %}{% if au.name == site.author.name %}<span class="me">{{ au.name }}</span>{% else %}{{ au.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+  <p class="paper-meta">{{ page.status | default: "Preprint" }}, {{ page.repository }}{% if page.online_date %}, posted {{ page.online_date | date: "%-d %B %Y" }}{% endif %}.{% if page.licence %} Licence: {% if page.licence_url %}<a href="{{ page.licence_url }}">{{ page.licence }}</a>{% else %}{{ page.licence }}{% endif %}.{% endif %}</p>
+
+  <p class="paper-actions">
+    {% if pdf_file %}<a class="btn btn-primary" href="{{ pdf_path | relative_url }}">Download PDF</a>{% endif %}
+    {% if page.repository_url %}<a class="btn" href="{{ page.repository_url }}">View on {{ page.repository }}</a>{% endif %}
+    {% if page.doi %}<a class="btn" href="https://doi.org/{{ page.doi }}">DOI: {{ page.doi }}</a>{% endif %}
+  </p>
+
+  {% if page.abstract %}
+  <h2>Abstract</h2>
+  <p class="paper-abstract">{{ page.abstract | escape }}</p>
+  {% endif %}
+
+  {% if page.keywords %}
+  <p class="paper-keywords"><strong>Keywords:</strong> {{ page.keywords | join: ", " }}</p>
+  {% endif %}
+
+  {{ content }}
+
+  {% assign affs = page.authors | where_exp: "au", "au.affiliation" %}
+  {% if affs.size > 0 %}
+  <h2>Authors</h2>
+  <ul class="paper-affiliations">
+    {% for au in page.authors %}<li>{{ au.name }}{% if au.affiliation %}, {{ au.affiliation }}{% endif %}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <h2>How to cite</h2>
+  {%- capture cite_authors -%}{% for au in page.authors %}{% assign parts = au.name | split: " " %}{{ parts | last }}, {% for n in parts %}{% unless forloop.last %}{{ n | slice: 0 }}.{% endunless %}{% endfor %}{% if forloop.rindex == 2 %} and {% elsif forloop.last == false %}, {% endif %}{% endfor %}{%- endcapture -%}
+  <p class="paper-cite">{{ cite_authors }} ({{ page.online_date | date: "%Y" }}). {{ page.title }}. {{ page.repository }} preprint{% if page.repository_id %} {{ page.repository_id }}{% endif %}.{% if page.doi %} https://doi.org/{{ page.doi }}{% endif %}</p>
+  {%- capture bib_authors -%}{% for au in page.authors %}{% assign parts = au.name | split: " " %}{{ parts | last }}, {{ parts | pop | join: " " }}{% unless forloop.last %} and {% endunless %}{% endfor %}{%- endcapture -%}
+  
+<pre class="paper-bibtex"><code>@misc{ {{- page.bibkey }},
+  title        = { {{- page.title -}} },
+  author       = { {{- bib_authors -}} },
+  year         = { {{- page.online_date | date: "%Y" -}} },
+  howpublished = { {{- page.repository }} preprint{% if page.repository_id %} {{ page.repository_id }}{% endif -%} },{% if page.doi %}
+  doi          = { {{- page.doi -}} },{% endif %}{% if page.repository_url %}
+  url          = { {{- page.repository_url -}} }{% endif %}
+}</code></pre>
+
+  <p class="paper-back"><a href="{{ '/publications/' | relative_url }}">← All publications</a></p>
+</article>

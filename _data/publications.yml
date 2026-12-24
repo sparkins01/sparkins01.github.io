@@ -383,6 +383,7 @@
   venue: SSRN preprint 7773764
   year: 2026
   doi: 10.2139/ssrn.7773764
+  page: /publications/auditing-agent-authority/
 - type: Preprints
   title: Asymmetric Angular Margin Learning for Open-Set Face Presentation Attack Detection
   authors:
@@ -469,6 +470,7 @@
   venue: SSRN preprint 7789338
   year: 2026
   doi: 10.2139/ssrn.7789338
+  page: /publications/wifi-csi-biometric-security/
 - type: Journal Articles
   title: 'Quantum and Quantum-Inspired Optimisation in Transport and Logistics: A Systematic Review'
   authors:

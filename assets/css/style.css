@@ -303,3 +303,23 @@ h3 { font-size: 1rem; margin: 1.2rem 0 .5rem; }
   .profile { grid-template-columns: 1fr; gap: 1rem; }
   .profile-photo, .profile-monogram { width: 120px; height: 120px; }
 }
+
+/* Featured papers on the About page */
+.featured-papers { margin: 1rem 0 .5rem; padding: .9rem 1.3rem; border: 1px solid var(--border); border-radius: 10px; }
+.featured-label { margin: 0 0 .35rem; font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.featured-papers ul { margin: 0; padding: 0; list-style: none; }
+.featured-papers li { margin: .3rem 0; }
+.featured-papers li a { font-weight: 600; }
+.featured-meta { display: block; color: var(--muted); font-size: .9rem; }
+
+/* Individual paper pages */
+.paper-authors { font-size: 1.05rem; margin: 0 0 .3rem; }
+.paper-meta { color: var(--muted); margin: 0 0 1rem; }
+.paper-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.5rem; }
+.paper-actions .btn-primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.paper-abstract { line-height: 1.65; }
+.paper-keywords { color: var(--muted); }
+.paper-affiliations { padding-left: 1.2rem; }
+.paper-cite { overflow-wrap: anywhere; }
+.paper-bibtex { overflow-x: auto; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; font-size: .85rem; background: var(--accent-soft); }
+.paper-back { margin-top: 2rem; }

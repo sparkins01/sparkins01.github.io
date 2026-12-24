@@ -231,6 +231,7 @@
   venue: SSRN preprint 7773764
   year: 2026
   doi: 10.2139/ssrn.7773764
+  page: /publications/auditing-agent-authority/
 
 - type: Preprints
   title: 'Wi-Fi Channel State Information for Biometric Security: A Systematic Review'
@@ -242,3 +243,4 @@
   venue: SSRN preprint 7789338
   year: 2026
   doi: 10.2139/ssrn.7789338
+  page: /publications/wifi-csi-biometric-security/

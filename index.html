@@ -42,6 +42,18 @@ title: About
   {% endif %}
 {% endfor %}
 
+{% assign featured = site.pages | where: "featured", true | sort: "featured_order" %}
+{% if featured.size > 0 %}
+<section class="featured-papers" aria-label="New papers">
+  <p class="featured-label">New papers</p>
+  <ul>
+  {% for f in featured %}
+    <li><a href="{{ f.url | relative_url }}">{{ f.title }}</a><span class="featured-meta">{{ f.status | default: "Preprint" }}, {{ f.repository }}, {{ f.online_date | date: "%B %Y" }}</span></li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
 <h2>Biography</h2>
 <p>
   Simon Parkinson is Professor of Cyber Security at Manchester Metropolitan University. His expertise

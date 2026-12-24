@@ -53,6 +53,7 @@ permalink: /publications/
           <span class="pub-type">{{ label }}</span>
           {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
           {% if p.url %}<a href="{{ p.url }}">Link</a>{% endif %}
+          {% if p.page %}<a href="{{ p.page | relative_url }}">Paper page</a>{% assign pp = site.pages | where: "url", p.page | first %}{% if pp.pdf %}{% assign pdfp = p.page | append: pp.pdf %}{% assign pdff = site.static_files | where: "path", pdfp | first %}{% if pdff %}<a href="{{ pdfp | relative_url }}">PDF</a>{% endif %}{% endif %}{% endif %}
           {% if p.abstract %}<details><summary>Abstract</summary><p class="pub-abstract">{{ p.abstract | escape }}</p></details>{% endif %}
           {% if p.award %}<span class="pub-award">★ {{ p.award }}</span>{% endif %}
         </span>
