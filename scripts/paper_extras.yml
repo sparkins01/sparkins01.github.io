@@ -5,6 +5,7 @@ over-entitlement-fuzzy-logic:
   pdf_note: The PDF is the authors' manuscript. The published version is available from the DOI.
 creeper-permission-creep:
   licence: CC BY 4.0
+  pdf_note: The PDF is the authors' manuscript. The published version is available from the DOI.
 analysing-ntfs-permissions:
   licence: CC BY 4.0
 wifi-gait-identification-transformer:
@@ -27,6 +28,7 @@ graph-based-multi-step-attacks:
   licence: CC BY 4.0
 reproducibility-event-log-research:
   licence: CC BY 4.0
+  pdf_note: The PDF is the authors' manuscript. The published version is available from the DOI.
 multi-step-attack-review:
   licence: CC BY 4.0
 csi-physical-layer-authentication:
