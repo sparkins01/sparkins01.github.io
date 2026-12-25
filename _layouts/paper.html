@@ -13,6 +13,8 @@ layout: default
     {% if page.doi %}<a class="btn" href="https://doi.org/{{ page.doi }}">DOI: {{ page.doi }}</a>{% endif %}
   </p>
 
+  {% if pdf_file and page.pdf_note %}<p class="paper-meta">{{ page.pdf_note }}</p>{% endif %}
+
   {% if page.abstract %}
   <h2>Abstract</h2>
   <p class="paper-abstract">{{ page.abstract | escape }}</p>

@@ -75,6 +75,8 @@ def main():
         if extra.get("licence"):
             page["licence"] = extra["licence"]
             page["licence_url"] = LICENCES[extra["licence"]]
+        if extra.get("pdf_note"):
+            page["pdf_note"] = extra["pdf_note"]
         if p["type"] == "Preprints" and p.get("url"):
             page["repository"] = "arXiv" if "arxiv.org" in p["url"] else "SSRN"
             page["repository_url"] = p["url"]

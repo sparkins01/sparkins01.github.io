@@ -1927,6 +1927,7 @@
   doi: 10.1016/S1353-4858(17)30069-7
   key: 8a5cbab13e9c437c855f82c800445e59
   page: /publications/access-control-ransomware/
+  abstract: A ransomware attack is potentially highly damaging for businesses of all size, and due to being financially motivated, is increasing in occurrence. Although continuous innovations in ransomware complexity make it hard to defend against, simple safeguards are often ignored. The safeguard discussed in this article is that of correctly implementing and auditing file system access control to limit locations where ransomware can encrypt data should it execute under the user’s credentials. A discussion of the mechanisms within Microsoft’s New Technology File System (NTFS) that create the potential to over allocate permissions is provided. Following this, steps are presented to derive a clear policy to assist in ransomware protection.
 - type: Conference Papers
   title: On the Exploitation of Automated Planning for Reducing Machine Tools Energy Consumption Between Manufacturing Operations
   authors:
