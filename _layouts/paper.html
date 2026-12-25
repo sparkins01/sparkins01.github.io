@@ -5,7 +5,7 @@ layout: default
 {%- assign pdf_file = site.static_files | where: "path", pdf_path | first -%}
 <article class="paper">
   <p class="paper-authors">{% for au in page.authors %}{% if au.name == site.author.name or au.name == "S. Parkinson" %}<span class="me">{{ au.name }}</span>{% else %}{{ au.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
-  {% if page.kind %}<p class="paper-meta">{{ page.status }}. {{ page.venue | escape }}, {{ page.year }}.</p>{% else %}<p class="paper-meta">{{ page.status | default: "Preprint" }}, {{ page.repository }}{% if page.online_date %}, posted {{ page.online_date | date: "%-d %B %Y" }}{% endif %}.{% if page.licence %} Licence: {% if page.licence_url %}<a href="{{ page.licence_url }}">{{ page.licence }}</a>{% else %}{{ page.licence }}{% endif %}.{% endif %}</p>{% endif %}
+  {% if page.kind %}<p class="paper-meta">{{ page.status }}. {{ page.venue | escape }}, {{ page.year }}.{% if page.licence %} Licence: <a href="{{ page.licence_url }}">{{ page.licence }}</a>.{% endif %}</p>{% else %}<p class="paper-meta">{{ page.status | default: "Preprint" }}, {{ page.repository }}{% if page.online_date %}, posted {{ page.online_date | date: "%-d %B %Y" }}{% endif %}.{% if page.licence %} Licence: {% if page.licence_url %}<a href="{{ page.licence_url }}">{{ page.licence }}</a>{% else %}{{ page.licence }}{% endif %}.{% endif %}</p>{% endif %}
 
   <p class="paper-actions">
     {% if pdf_file %}<a class="btn btn-primary" href="{{ pdf_path | relative_url }}">Download PDF</a>{% endif %}

@@ -14,6 +14,9 @@ DATA = ROOT / "_data" / "publications.yml"
 STATUS = {"Journal Articles": "Journal article", "Conference Papers": "Conference paper",
           "Book Chapters": "Book chapter", "Books": "Book", "Preprints": "Preprint"}
 
+LICENCES = {f"CC {k.upper()} 4.0": f"https://creativecommons.org/licenses/{k}/4.0/"
+            for k in ("by", "by-nc", "by-nc-nd")}
+
 
 def name_parts(name):
     first, _, last = name.rpartition(" ")
@@ -49,12 +52,16 @@ def main():
     header = DATA.open(encoding="utf-8").readline()
     pubs = yaml.safe_load(DATA.read_text(encoding="utf-8"))
     papers = yaml.safe_load((ROOT / "scripts" / "paper_pages.yml").read_text(encoding="utf-8"))
+    extras = yaml.safe_load((ROOT / "scripts" / "paper_extras.yml").read_text(encoding="utf-8"))
     for slug, start in papers.items():
         hits = [p for p in pubs if p["title"].lower().startswith(start.lower())]
         if len(hits) != 1:
             raise SystemExit(f"{slug}: {len(hits)} publications start with {start!r}")
         p = hits[0]
         p["page"] = f"/publications/{slug}/"
+        extra = extras.get(slug, {})
+        if not p.get("abstract") and extra.get("abstract"):
+            p["abstract"] = extra["abstract"]
         abstract = " ".join((p.get("abstract") or "").split())
         key = name_parts(p["authors"][0])[1].lower() + str(p["year"]) + slug.split("-")[0]
         page = {"layout": "paper", "title": p["title"],
@@ -65,6 +72,9 @@ def main():
                 "number": p.get("number"), "pages": p.get("pages"), "publisher": p.get("publisher"),
                 "doi": p.get("doi"), "pdf": f"{slug}.pdf",
                 "citation": cite(p), "bibtex": bibtex(p, key), "abstract": abstract}
+        if extra.get("licence"):
+            page["licence"] = extra["licence"]
+            page["licence_url"] = LICENCES[extra["licence"]]
         if p["type"] == "Preprints" and p.get("url"):
             page["repository"] = "arXiv" if "arxiv.org" in p["url"] else "SSRN"
             page["repository_url"] = p["url"]
