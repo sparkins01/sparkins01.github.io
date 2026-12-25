@@ -244,3 +244,12 @@
   year: 2026
   doi: 10.2139/ssrn.7789338
   page: /publications/wifi-csi-biometric-security/
+
+- type: Conference Papers
+  title: Automated planning for administrating role-based access control
+  authors:
+  - Simon Parkinson
+  - Saad Khan
+  - Lukáš Chrpa
+  venue: Scheduling and Planning Applications woRKshop (SPARK)
+  year: 2020

@@ -1,0 +1,51 @@
+# Papers that get their own page under /publications/<slug>/.
+# slug: start of the title as it appears in _data/publications.yml
+# To add one: add a line, run `python3 scripts/make_paper_pages.py`, then put
+# the PDF (if you may host it) at publications/<slug>/<slug>.pdf
+
+# Agent authority and access control auditing
+elastic-least-privilege: Towards Elastic Least Privilege for Agent Planning
+showing-agents-tool-privilege: Does Showing Agents the Privilege of Their Tools
+access-control-security-analysis-survey: A Survey on Empirical Security Analysis of Access Control Systems
+over-entitlement-fuzzy-logic: Identifying high-risk over-entitlement
+creeper-permission-creep: "Creeper: a tool for detecting permission creep"
+auditing-file-system-permissions: Auditing file system permissions using association rule mining
+file-system-permission-irregularities: Identification of irregularities and allocation suggestion
+analysing-ntfs-permissions: A Novel Software Tool for Analysing NT File System Permissions
+access-control-ransomware: Use of Access Control to Minimise Ransomware Impact
+security-auditing-fog: Security Auditing in the Fog
+cloud-security-auditing: Towards A Multi-tiered Knowledge-based System
+planning-administrative-tasks: Automated Planning of Administrative Tasks
+planning-role-based-access-control: Automated planning for administrating role-based access control
+
+# Biometrics and Wi-Fi channel state information
+wifi-gait-identification-transformer: Transformer Network-based Gait Identification
+csi-crowd-counting: Parameter-Efficient Domain Adaption for CSI Crowd-Counting
+lightweight-csi-authentication: Light Weight CSI-Based Physical Layer Authentication
+csi-physical-layer-authentication: Channel state information based physical layer authentication
+csi-standing-sitting-postures: Classifying Participant Standing and Sitting Postures
+commodity-wifi-gait-esp32: Why Commodity WiFi Sensors Fail
+keystroke-template-ageing: Template Ageing and Longitudinal Verification
+keystroke-dynamics-longitudinal: An empirical analysis of keystroke dynamics in passwords
+password-policy-keystroke-authentication: Password policy characteristics and keystroke
+keystroke-template-generalisability: Repetition and Template Generalisability
+fitness-trackers-authentication: Low-cost fitness and activity trackers
+wearable-health-data-biometrics: Biometric Systems utilising Health Data
+wearable-biometric-cryptosystems: The Emerging Challenges of Wearable Biometric Cryptosystems
+adg-mae-face-anti-spoofing: "AdG-MAE: Adaptive Gated"
+face-presentation-attack-survey: A survey of deep learning for face presentation attack detection
+face-presentation-attack-angular-loss: Enhancing Face Presentation Attack Detection Using Angular Loss
+asymmetric-angular-margin-face: Asymmetric Angular Margin Learning
+
+# Security event-log auditing
+expert-knowledge-event-logs: Discovering and utilising expert knowledge
+event-log-rule-mining-planning: Eliciting and utilising knowledge for security event log analysis
+event-log-chi-squared: Identifying Irregularities in Security Event Logs
+context-based-event-log-forensics: Context-based irregular activity detection
+graphbad-anomaly-detection: "GraphBAD: A General Technique"
+causal-connections-event-logs: Causal Connections Mining
+reproducibility-event-log-research: Reproducibility in event-log research
+event-log-correlation-multi-step: Event Log Correlation for Multi
+graph-based-multi-step-attacks: Graph-based detection of multi-step attacks
+multi-step-attack-review: A Review on Multi-step Attack Detection
+small-language-models-event-logs: Fine-Tuning Small Language Models

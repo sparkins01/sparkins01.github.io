@@ -18,12 +18,42 @@
   <meta name="citation_author_institution" content="{{ au.affiliation | escape }}">
   {%- endif %}
   {%- endfor %}
+  {%- if page.kind %}
+  <meta name="citation_publication_date" content="{{ page.year }}{% if page.month %}/{% if page.month < 10 %}0{% endif %}{{ page.month }}{% endif %}">
+  {%- case page.kind %}
+  {%- when "Journal Articles" %}
+  <meta name="citation_journal_title" content="{{ page.venue | escape }}">
+  {%- when "Conference Papers" %}
+  <meta name="citation_conference_title" content="{{ page.venue | escape }}">
+  {%- when "Book Chapters" %}
+  <meta name="citation_inbook_title" content="{{ page.venue | escape }}">
+  {%- endcase %}
+  {%- if page.volume %}
+  <meta name="citation_volume" content="{{ page.volume }}">
+  {%- endif %}
+  {%- if page.number %}
+  <meta name="citation_issue" content="{{ page.number }}">
+  {%- endif %}
+  {%- if page.pages %}
+  {%- assign pp = page.pages | replace: "–", "-" | split: "-" %}
+  <meta name="citation_firstpage" content="{{ pp[0] }}">
+  {%- if pp[1] %}
+  <meta name="citation_lastpage" content="{{ pp[1] }}">
+  {%- endif %}
+  {%- endif %}
+  {%- if page.publisher %}
+  <meta name="citation_publisher" content="{{ page.publisher | escape }}">
+  {%- endif %}
+  {%- else %}
   <meta name="citation_publication_date" content="{{ page.online_date | date: "%Y/%m/%d" }}">
   <meta name="citation_online_date" content="{{ page.online_date | date: "%Y/%m/%d" }}">
+  {%- endif %}
   {%- if page.doi %}
   <meta name="citation_doi" content="{{ page.doi }}">
   {%- endif %}
+  {%- if page.repository %}
   <meta name="citation_technical_report_institution" content="{{ page.repository }}">
+  {%- endif %}
   {%- if page.repository_id %}
   <meta name="citation_technical_report_number" content="{{ page.repository_id }}">
   {%- endif %}

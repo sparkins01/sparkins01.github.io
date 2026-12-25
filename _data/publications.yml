@@ -25,6 +25,7 @@
   url: https://arxiv.org/abs/2610.40975
   year: 2026
   month: 10
+  page: /publications/showing-agents-tool-privilege/
 - type: Preprints
   title: Towards Elastic Least Privilege for Agent Planning
   authors:
@@ -35,6 +36,7 @@
   url: https://arxiv.org/abs/2610.40981
   year: 2026
   month: 10
+  page: /publications/elastic-least-privilege/
 - type: Preprints
   title: Caption-Mediated Perceived-Safety Estimation for Pedestrian Routing
   authors:
@@ -57,6 +59,7 @@
   url: https://arxiv.org/abs/2609.29851
   year: 2026
   month: 9
+  page: /publications/keystroke-template-ageing/
 - type: Conference Papers
   title: Applying the New IEC 63452 OT Railway Cybersecurity Standard to Operators and System Integrators
   authors:
@@ -89,6 +92,7 @@
   abstract: This paper introduces a novel physical layer authentication technique for Internet of Things (IoT) networks, leveraging channel state information (CSI) data from Wi-Fi signals to distinguish between authorised and unauthorised nodes and thereby enhancing security without compromising performance. The core novelty lies in its integrated framework, which employs non-negative matrix factorization (NMF) for efficient feature selection and a Gaussian mixture model (GMM) for identifying complex patterns within the CSI data specifically adapted to the dynamic nature of IoT networks. NMF is utilised to mitigate the high dimensionality and redundancy inherent in raw CSI metrics, reducing processing load, extracting salient features, alleviating overfitting risks, and exhibiting superior resilience to noise. Following NMF, the GMM component is used for data classification, capitalising on its probabilistic and soft clustering attributes to represent intricate distributions and handle heterogeneous
     CSI data characteristics. This integrated proposed methodology not only exploits the inherent nonlinear and probabilistic characteristics of CSI data but also upholds computational efficiency, making it highly suitable for implementation in resource-constrained IoT wireless networks. The model achieves exceptional classification proficiency, with an accuracy rate of 99.83 percent and a recall of 100 percent, which are crucial for cybersecurity and anomaly detection. Furthermore, the system is designed for efficiency and minimal resource consumption, exhibiting good computational efficiency, reduced training duration, and lower energy consumption compared with more complex, heavily exploited architectures for CSI data processing like CNN and CNN + LSTM, making it particularly suitable for resource-constrained IoT environments.
   key: e1f9d28acbd548ae8997e9bac9b4656e
+  page: /publications/lightweight-csi-authentication/
 - type: Journal Articles
   title: 'Reproducibility in event-log research: a parametrised generator and benchmark for event-based signatures'
   authors:
@@ -105,6 +109,7 @@
   abstract: Event-based datasets are crucial for cybersecurity analysis. A key use case is detecting event-based signatures, which represent attacks spanning multiple events and can only be understood once the relevant events are identified and linked. Analysing event datasets is essential for monitoring system security, but their growing volume and frequency create significant scalability and processing difficulties. Researchers rely on these datasets to develop and test techniques for automatically identifying signatures. However, because real datasets are security-sensitive and rarely shared, it becomes difficult to perform meaningful comparative evaluation between different approaches. This work addresses this evaluation limitation by offering a systematic method for generating event logs with known ground truth, enabling reproducible and comparable research. We present a novel parametrised generation technique capable of producing synthetic event datasets that contain event-based signatures
     for discovery. To demonstrate the capabilities of the technique, we provide a benchmark in signature detection. Our benchmarking demonstrated the suitability of DBSCAN, achieving a score greater than 0.95 Adjusted Rand Index on most generated datasets. This work enhances the ability of researchers to develop and benchmark new cybersecurity techniques, ultimately contributing to more robust and effective cybersecurity measures.
   key: 1d0a264fc6ef43d2a9878fb3b3fd6b9b
+  page: /publications/reproducibility-event-log-research/
 - type: Journal Articles
   title: 'AdG-MAE: Adaptive Gated Masked Autoencoder for Domain-Generalised Face Anti-Spoofing'
   authors:
@@ -119,6 +124,7 @@
   abstract: 'Domain generalisation in Face Anti-Spoofing (FAS) remains a fundamental challenge due to the entangled nature of domain-specific attributes (e.g., lighting, background) and intrinsic spoofing patterns. While existing methods attempt to learn generalised features through complex multi-stream architectures or adversarial training, they often overlook the optimal stage at which frequency information should be integrated. In this paper, we propose the Adaptive Gated Masked Autoencoder (AdG-MAE), a principled framework that decouples structural learning from texture refinement to achieve high generalisation with minimal inference-stage complexity. We introduce a two-stage inductive bias design: First, we demonstrate that a standard spatial reconstruction objective during pre-training establishes a robust structural foundation, superior to frequency-constrained pre-training methods. To enable resource-efficient Vision Transformers (TinyViT) to learn such representations from limited
     data, we propose a novel Adaptive Gated Self-Attention (AGS) mechanism. This dynamic gate functions as a structural curriculum, transitioning the model from local-dominant processing to global signal amplification. Second, to explicitly bridge the domain gap during fine-tuning, we introduce a Spectral Reweighting Augmentation (SRA) mechanism. By suppressing low-frequency domain identifiers and amplifying high-frequency spoofing patterns, SRA directs the pre-trained encoder toward domain-invariant texture patterns. Extensive experiments across four cross-domain benchmarks demonstrate that AdG-MAE achieves state-of-the-art performance (Average HTER: 5.24%) with significantly lower inference overhead (∼0.65 GFLOPs), validating the effectiveness of our decoupled learning paradigm for resource-constrained deployment.'
   key: 6b548b7c6f3c445db5c3a1132c12c8a0
+  page: /publications/adg-mae-face-anti-spoofing/
 - type: Conference Papers
   title: Assessing the Impact of Cyber Attacks on Traffic Flow with Mixed Autonomous and Human-Driven Vehicles
   authors:
@@ -149,6 +155,7 @@
   abstract: Multi-step attacks, including advanced persistent threats (APT), distributed denial of service (DDoS) and botnets, are still among the most sophisticated threats that modern organisations are experiencing today. Most traditional methods of detecting these threats have difficulties identifying unknown types of events from unknown sources. In this study, we introduce a reproducible GCN-based event-log correlation framework for Multi-step attack detection. In this work, we replicated GC-PTransE for APT reasoning (Phase-1), then extended GC-PTransE into practical lightweight variants for DDoS and Botnet detection (Phase-3) using a common PyG graph interface. Our models demonstrated significant improvements over all categories of attacks. Using the CICIDS2017 (DDoS) dataset, our model achieved 98% accuracy, 100% precision, and 94% recall. With the CTU-13 (Botnet) dataset, GETrans++ achieved 98% accuracy, 100% precision, and 47% recall. The 72% APT-relevance hit rate from our Phase
     1 replication demonstrates that GCN can be deployed, providing good efficiency. Finally, by using neighbourhood batching, we avoided the need to store entire graphs in memory, thereby allowing for deployments on commodity CPU/GPU architectures. Limitations of this study included the class imbalance in enterprise logs (Phase 2) and the lack of heterogeneous operational datasets, both of which were identified as areas for future study.
   key: 152073b094444ccb86275e06b0ee0c10
+  page: /publications/graph-based-multi-step-attacks/
 - type: Journal Articles
   title: Cybersecurity Compliance for Operational Technology using Large Language Models
   authors:
@@ -178,6 +185,7 @@
   year: 2026
   month: 5
   doi: 10.48550/arXiv.2605.06330
+  page: /publications/small-language-models-event-logs/
 - type: Conference Papers
   title: Strategic Coalition-Based Coordination of Autonomous Vehicles Under Deceptive Behaviour at Intersections
   authors:
@@ -278,6 +286,7 @@
   abstract: 'Wireless sensing has become a prominent choice for human activity recognition, valued for its non-intrusive operation and privacy-conscious design. However, it grapples with environmental challenges, especially from static (e.g., furniture) and dynamic objects (e.g., people walking), as well as how demographic factors such as BMI and sensor quantity affect accuracy. This paper addresses these gaps through a focused experiment on gait-based participant identification. Our methods and techniques encompass variance exploration for movement detection, Channel Power Distribution (CPD) analysis, and polynomial fitting to determine walking direction.We present a novel model for gait recognition, using a hybrid architecture that combines convolutional layers, LSTM blocks with residual connections, and multi-head self-attention mechanisms. We conducted a comprehensive evaluation of our gait identification system using two datasets: MultiEnvironment and HWDD. Both consist of data from
     10 volunteers. We achieved 96.1% and 96.66% accuracy for MultiEnvironment and HWDD, respectively. To benchmark our system, we selected four state-of-the-art pre-trained models: Transformer, LSTM, CNN and SVM. Finally, we benchmark our technique against a dataset that we collected for 25 individuals, demonstrating an accuracy better than other state-of-the-art techniques of 97.9%.'
   key: 38f15e4d251a4f279278462d57489a4e
+  page: /publications/wifi-gait-identification-transformer/
 - type: Journal Articles
   title: Cyberattack impacts and mitigation tradeoff in CAV-based fixed-route and demand-responsive transit systems
   authors:
@@ -349,6 +358,7 @@
   abstract: Event log correlation (ELC) is central to detecting multi-step attacks (MSAD) that unfold across heterogeneous systems and long time horizons. This review synthesises ELC families—mining/sequence, graph learning, provenance/causal correlation, and hybrid LLM-assisted approaches—through an MSAD-first lens that ties methods to attack stages and datasets. We report operational metrics (false-alarm reduction, detection time, throughput/storage) and classifier metrics (Accuracy/F1) as the authors present them, enabling fair comparison across 2025 works. Compared with prior surveys, we contribute a challenge mitigation map (false positives, latency/throughput, heterogeneity), a 2025-only section covering NDSS/USENIX/Neurocomputing studies and a recent Graph Convolutional Network (GCN) article (Multi dataset, Multi-family detection pipeline), and a roadmap spanning mining, graph, provenance/causal, and LLM-assisted correlation for scalable, real-time deployments. We also provide an
     attack-coverage matrix and a machine-readable extraction (8 papers 15+ fields) to support reproducible synthesis and practitioner adoption.
   key: e4aa92c7fd774b78a915861897df400f
+  page: /publications/event-log-correlation-multi-step/
 - type: Journal Articles
   title: Simulation of DoS and jamming attacks on railway control systems over TCP/IP and radio frequency
   authors:
@@ -376,6 +386,7 @@
   url: https://arxiv.org/abs/2601.02177
   year: 2026
   month: 1
+  page: /publications/commodity-wifi-gait-esp32/
 - type: Preprints
   title: A Systematic Review of Auditing Agent Authority
   authors:
@@ -394,6 +405,7 @@
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6353858
   year: 2026
   doi: 10.2139/ssrn.6353858
+  page: /publications/asymmetric-angular-margin-face/
 - type: Preprints
   title: Enhancing Face Presentation Attack Detection Using Angular Loss
   authors:
@@ -404,6 +416,7 @@
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6075863
   year: 2026
   doi: 10.2139/ssrn.6075863
+  page: /publications/face-presentation-attack-angular-loss/
 - type: Journal Articles
   title: 'HuddsTrafficFL: A benchmark testbed and dataset for Byzantine-robust federated learning in urban traffic systems'
   authors:
@@ -438,6 +451,7 @@
   year: 2026
   doi: 10.1109/JIOT.2026.3728259
   note: Advance online publication
+  page: /publications/csi-crowd-counting/
 - type: Journal Articles
   title: 'Securing the eAIP: A Cross-National Assessment of Web Security Controls in Safety-Critical Aeronautical Information Infrastructure'
   authors:
@@ -503,6 +517,7 @@
   abstract: Face anti-spoofing detection (FASD) has become a crucial technology due to the alarming advancements in presentation attacks (PAs). As more novel PAs with realistic generative capabilities emerge, improved biometric security solutions are needed to address these evolving threats. In early and foundational work, FASD techniques focused mainly on handcrafted features that were unreliable due to their limited representation capacity. In the recent decade, with the advancements in deep learning and its capabilities for image processing tasks and the emergence of large datasets, improvements in the performance of detecting PAs have been achieved. However, as research progresses rapidly, there is an absence of a comprehensive analysis of detection methods to understand the strengths and weaknesses of different types of approaches. Although various approaches utilise sensors in addition to RGB cameras, in this paper, we focus specifically on RGB camera-based methods and provide a comprehensive
     review of deep learning-based FASDs, including generalised models developed to date. In addition, the datasets are presented, along with the evaluation protocols and metrics.
   key: 7d13b9b7b03945438675550443518c74
+  page: /publications/face-presentation-attack-survey/
 - type: Journal Articles
   title: A Systematic Literature Review of Simulated Cyber Attacks on Vehicles and Urban Traffic Control
   authors:
@@ -596,6 +611,7 @@
   abstract: Multi-step Attacks (MSAs) pose a significant cybersecurity threat, aiming at valuable assets and essential infrastructure across diverse sectors. This study offers an in-depth investigation of methodologies for multi-step attack detection, prevention, and automation (DPA). It looks at terms such as ‘multi-stage’ and ‘composite’ attacks, highlighting shared characteristics, including their complexity, persistence, and evasion tactics. The document highlights the significant obstacles contemporary detection systems encounter, especially in managing high-dimensional data, comprehending the sequential characteristics of attacks, and sustaining real-time detection efficacy. The research employs comprehensive visualizations and statistics to demonstrate industry-specific behaviors associated with these challenges. The study assesses the pros and cons of machine/deep learning and graph-based approaches using performance metrics, execution time, and cross-dataset analyses. This review
     significantly identifies prevalent concerns across multiple research studies and their respective frequencies. This underscores the necessity for more dependable, robust, and scalable approaches capable of adapting to the expanding threat landscape, including zero-day vulnerabilities. This review offers scholars and practitioners novel insights into formulating multi-layered threat identification and response tactics to enhance cybersecurity frameworks. Furthermore, it examines how different methodologies used for threat detection, such as machine learning (ML), graph-based techniques, and large language models (LLMs), address particular challenges such as elevated false positives (FPs), dynamic threat patterns, and high-dimensional data processing, while emphasizing the limitations of existing solutions.
   key: 845e1796d1dd418484210cb5f889ad7d
+  page: /publications/multi-step-attack-review/
 - type: Journal Articles
   title: A contextual framework to standardise the communication of machine learning cyber security characteristics
   authors:
@@ -692,6 +708,7 @@
   abstract: Security problems loom big in the fast-growing world of Internet of Things (IoT) networks, which is characterised by unprecedented interconnectedness and data-driven innovation, due to the inherent susceptibility of wireless infrastructure. One of the most pressing concerns is user authentication, which was originally intended to prevent unwanted access to critical information but has since expanded to provide tailored service customisation. We suggest a Wi-Fi sensing-based physical layer authentication method for IoT networks to solve this problem. Our proposed method makes use of raw channel state information (CSI) data from Wi-Fi signals to create a hybrid deep-learning model that combines convolutional neural networks and long short-term memory networks. Rigorous testing yields an astonishing 99.97% accuracy rate, demonstrating the effectiveness of our CSI-based verification. This technology not only strengthens wireless network security but also prioritises efficiency and
     portability. The findings highlight the practicality of our proposed CSI-based physical layer authentication, which provides lightweight and precise protection for wireless networks in the IoT.
   key: 4fd32f0b4cbe4ddc90633677d840f968
+  page: /publications/csi-physical-layer-authentication/
 - type: Journal Articles
   title: Using computational systematic social observation to identify environmental correlates of fear of crime
   authors:
@@ -778,6 +795,7 @@
   doi: 10.3390/cryptography8030027
   abstract: Cryptographic key generation and data encryption and decryption using wearable biometric technologies is an emerging research area with significant potential for authentication and communication security. The research area is rapidly developing, and a comprehensive review of recently published literature is necessary to establish emerging challenges. This research article aims to critically investigate and synthesize current research using biometric cryptosystems that use behavior or medico-chemical characteristics, ranging from gate analysis to gaze tracking. The study will summarize the state of knowledge, identify critical research gaps, and provide insight into promising future implications and applications that can enable the realization of user-specific and resilient solutions for authentication and secure communication demands.
   key: 5cb227f318654ecfb3d8f05972e84f00
+  page: /publications/wearable-biometric-cryptosystems/
 - type: Technical Reports
   title: Recommendations on Bilateral Government-Private Sector Sharing of Threat Intelligence
   authors:
@@ -1069,6 +1087,7 @@
   abstract: Event logs are a powerful source of digital evidence as they contain detailed information about activities performed on a computer. Forensic investigation of the event logs is a challenging and time-consuming task due to their large volume and continuous generation. A significant amount of time, effort, and knowledge is required to interpret their contents, discovering irregular events that are potentially pertinent to the investigation. As the number of digital investigations increases, so too must resources available to investigators. This requires new techniques to make the process easier and faster, reducing the burden on human investigators as well as being resource efficient. In this paper, a novel solution is presented to examine event logs and automatically identify irregular activities during forensic analysis. The proposed solution utilises a rare itemset mining approach to establish relationships among event entries, based on their contents. Following on, identified
     event relationships are ordered based on their temporal order to represent the timeline or sequence of activity. The solution is also capable of prioritising identified activities by calculating their degree of irregularity. The empirical analysis is performed on 15 live machines, and the results are discussed in terms of accuracy and performance metrics.
   key: dc9a223643c442a285ec950b243eb026
+  page: /publications/context-based-event-log-forensics/
 - type: Journal Articles
   title: Classifying Participant Standing and Sitting Postures Using Channel State Information
   authors:
@@ -1085,6 +1104,7 @@
   abstract: Recently, channel state information (CSI) has been identified as beneficial in a wide range of applications, ranging from human activity recognition (HAR) to patient monitoring. However, these focused studies have resulted in data that are limited in scope. In this paper, we investigate the use of CSI data obtained from an ESP32 microcontroller to identify participants from sitting and standing postures in a many-to-one classification. The test is carried out in a controlled isolated environment to establish whether a pre-trained model can distinguish between participants. A total of 15 participants were recruited and asked to sit and stand between the transmitter (Tx) and the receiver (Rx), while their CSI data were recorded. Various pre-processing algorithms and techniques have been incorporated and tested on different classification algorithms, which have gone through parameter selection to enable a consistent testing template. Performance metrics such as the confusion matrix,
     accuracy, and elapsed time were captured. After extensive evaluation and testing of different classification models, it has been established that the hybrid LSTM-1DCNN model has an average accuracy of 84.29% and 74.13% for sitting and standing postures, respectively, in our dataset. The models were compared with the BedroomPi dataset and it was found that LSTM-1DCNN was the best model in terms of performance. It is also the most efficient model with respect to the time elapsed to sit and stand.
   key: 75e4c01c0d3d4399a3f68b5e4fcd4ad4
+  page: /publications/csi-standing-sitting-postures/
 - type: Conference Papers
   title: Repetition and Template Generalisability for Instance-Based Keystroke Biometric Systems
   authors:
@@ -1103,6 +1123,7 @@
     8 weeks, following the same template creation and matching process, to gain an understanding of which week's timings produce more generalised templates, providing a lower Equal Error Rate when matched against samples from all weeks.
   key: 611e3a2900024e61860940df405a1972
   award: Best Presentation Award, CCAI 2023
+  page: /publications/keystroke-template-generalisability/
 - type: Conference Papers
   title: Automated Planning to Prioritise Digital Forensics Investigation Cases Containing Indecent Images of Children
   authors:
@@ -1142,6 +1163,7 @@
   abstract: There any many different access control systems, yet a commonality is that they provide flexible mechanisms to enforce different access levels. Their importance in organisations to adequately restrict resources, coupled with their use in a dynamic environment, mandates the need to routinely perform policy analysis. The aim of performing analysis is often to identify potential problematic permissions, which have the potential to be exploited and could result in data theft and unintended modification. There is a vast body of published literature on analysing access control systems, yet as performing analysis has a strong end-user motivation and is grounded in security challenges faced in real-world systems, it is important to understand how research is developing, what are the common themes of interest, and to identify key challenges that should be addressed in future work. To the best of the authors’ knowledge, no survey has been performed to gain an understanding of empirical
     access control analysis, focussing on how techniques are evaluated and how they align to the needs of real-world analysis tasks. This article provides a systematic literature review, identifying and summarising key works. Key findings are identified and discussed as areas of future work.
   key: 21077f9d7de44d3ca6fff71514c9be68
+  page: /publications/access-control-security-analysis-survey/
 - type: Conference Papers
   title: On the Variability in the Application and Measurement of Supervised Machine Learning in Cyber Security
   authors:
@@ -1184,6 +1206,7 @@
   abstract: The use of keystroke timings as a behavioural biometric in fixed-text authentication mechanisms has been extensively studied. Previous research has investigated in isolation the effect of password length, character substitution, and participant repetition. These studies have used publicly available datasets, containing a small number of passwords with timings acquired from different experiments. Multiple experiments have also used the participant's first and last name as the password; however, this is not realistic of a password system. Not only is the user's name considered a weak password, but their familiarity with typing the phrase minimises variation in acquired samples as they become more familiar with the new password. Furthermore, no study has considered the combined impact of length, substitution, and repetition using the same participant pool. This is explored in this work, where the authors collected timings for 65 participants, when typing 40 passwords with varying
     characteristics, 4 times per week for 8 weeks. A total of 81,920 timing samples were processed using an instance-based distance and threshold matching approach. Results of this study provide empirical insight into how a password policy should be created to maximise the accuracy of the biometric system when considering substitution type and longitudinal effects.
   key: 873387bfc62048dd936299b02acac90e
+  page: /publications/keystroke-dynamics-longitudinal/
 - type: Book Chapters
   title: A Case Study of Using Machine Learning Techniques for COVID-19 Diagnosis
   authors:
@@ -1277,6 +1300,7 @@
   abstract: Analysing access control policies is an essential process for ensuring over-prescribed permissions are identified and removed. This is a time-consuming and knowledge-intensive process, largely because there is a wealth of policy information that needs to be manually examined. Furthermore, there is no standard definition of what constitutes an over-entitled permission within an organisation’s access control policy, making it not possible to develop automated rule-based approaches. It is often the case that over-entitled permissions are subjective to an organisation’s role-based structure, where access is be divided and managed based on different employee needs. In this context, an irregular permission could be one where an employee has frequently changed roles, thus accumulating a wide-ranging set of permissions. There is no one size fits all approach to identifying permissions where an employee is receiving more permission than is necessary, and it is necessary to examine them
     in the context of the organisation to establish their individual risk. Risk is not a binary measure and, in this work, an approach is built using Fuzzy Logic to determine an overall risk rating, which can then be used to make a more informed decision as to whether a user is over-entitled and presenting risk to the organisation. This requires the exploratory use of establishing resource sensitivity and user trust as measures to determine a risk rating. The paper presents a generic solution, which has been implemented to perform experimental analysis on Microsoft’s New Technology File System to show how this works in practice. A simulation using expert knowledge for comparison is then performed to demonstrate how effective it is at helping the user identify potential irregular permissions.
   key: 4036220f51c54b509b048b4ce4e18bf7
+  page: /publications/over-entitlement-fuzzy-logic/
 - type: Journal Articles
   title: Robust data expansion for optimised modelling using adaptive neuro-fuzzy inference systems
   authors:
@@ -1362,6 +1386,7 @@
   abstract: Behavioural biometrics have the potential to provide an additional or alternative authentication mechanism to those involving a shared secret (i.e., a password). Keystroke timings are the focus of this study, where key press and release timings are acquired whilst monitoring a user typing a known phrase. Many studies exist in keystroke biometrics, but there is an absence of literature aiming to understand the relationship between characteristics of password policies and the potential of keystroke biometrics. Furthermore, benchmark data sets used in keystroke biometric research do not enable useful insights into the relationship between their capability and password policy. In this work, we consider substitutions of uppercase, numeric, special characters, and their combination on passwords derived from English words. We acquire timings for 42 participants for the same 40 passwords. We implement a matching system using the Manhattan distance measure with seven different feature
     sets, culminating in an Equal Error Rate of between 6-11% and accuracy values between 89-94%, demonstrating comparable accuracy to other threshold-based systems. Further analysis suggests that the best feature sets are those containing all timings and trigraph press to press. Evidence also suggests that phrases containing fewer characters have greater accuracy, except for those with special character substitutions.
   key: c869ebe2a0a74480bf95208ad1e286e1
+  page: /publications/password-policy-keystroke-authentication/
 - type: Books
   title: Digital Forensic Investigation of Internet of Things (IoT) Devices
   authors:
@@ -1394,6 +1419,7 @@
   abstract: Fitness and activity tracking devices acquire, process, and store rich behavioural data that is consumed by the end-user to learn health insights. This rich data source also enables a secondary use of being part of a biometric authentication system. However, there are many open research challenges with the use of data generated by fitness and activity trackers as a biometric source. In this paper, the challenge of using data acquired from low-cost devices is tackled. This includes investigating how to best partition the data to deduce repeatable behavioural traits while maximising the uniqueness between participant data sets. In this exploratory research, three months' worth of data (heart rate, step count, and sleep) for five participants is acquired and utilised in its raw form from low-cost devices. It is established that dividing the data into 14 hour segments is deemed the most suitable based on measuring coefficients of variance. Several supervised machine learning algorithms
     are then applied where the performance is evaluated by six metrics to demonstrate the potential of employing this data source in biometric-based security systems.
   key: dab4697b596946d992945ab06e89136a
+  page: /publications/fitness-trackers-authentication/
 - type: Journal Articles
   title: 'Exploring expert perceptions about the cyber security and privacy of Connected and Autonomous Vehicles: A thematic analysis approach'
   authors:
@@ -1446,6 +1472,7 @@
   doi: 10.1145/3400030
   abstract: Health data are being increasingly sensed from the health-based wearable Internet of Things (IoT) devices, providing much-needed fitness and health tracking. However, data generated also present opportunities within computer security, specifically with biometric systems used for identification and authentication purposes. This article performs a systematic review of health-based IoT data collected from wearable IoT technology. This involved performing research in the underlying data sources, what they are collected for in terms of their health monitoring, and the underlying data characteristics. Furthermore, it explores existing work in computer security using these data sources, identifying key themes of work, key limitations, and challenges. Finally, key opportunities are provided as summaries to the potential of health-based IoT data, highlighting challenges that are yet to be addressed, which motivate areas of future work.
   key: dd8f408bf7df43e79f1b161af4aa5e7a
+  page: /publications/wearable-health-data-biometrics/
 - type: Journal Articles
   title: 'Built environment attributes and crime: an automated machine learning approach'
   authors:
@@ -1503,6 +1530,15 @@
   abstract: Considering the ever-growing ubiquity of technology, there is an associated growth in the possibility of digital devices being related to a criminal investigation or civil litigation. GPS devices, unmanned aerial vehicles (UAVs), wearables, smart home devices, vehicle data collectors and smart phones are just a few of the digital devices that can produce evidential information during investigations. As the variety of digital devices is increasing, the storage capacity of each is also rising exponentially. Due to the varied and large volumes of data produced by these devices, law enforcement agencies (LEAs) worldwide are facing a significant backlog of cases. This in turn has culminated in significant delays in dealing with cases that urgently require digital forensic investigations (DFIs). Therefore, it is of paramount importance that new research approaches be adopted to address such challenges. To this end, this paper evaluates the existing set of circumstances surrounding
     the field of Digital Forensics (DF). Our research study makes two important contributions to the field of DF. First, it identifies and analyses the most important mid- and long-term challenges that need to be considered by LEAs. Second, it proposes important specific future research directions, the undertaking of which can assist LEAs in adopting a new approach to addressing these challenges.
   key: 54b2f3a58f274d4395c87827ed929a5c
+- type: Conference Papers
+  title: Automated planning for administrating role-based access control
+  authors:
+  - Simon Parkinson
+  - Saad Khan
+  - Lukáš Chrpa
+  venue: Scheduling and Planning Applications woRKshop (SPARK)
+  year: 2020
+  page: /publications/planning-role-based-access-control/
 - type: Journal Articles
   title: 'Creeper: a tool for detecting permission creep in file system access controls'
   authors:
@@ -1520,6 +1556,7 @@
   abstract: Access control mechanisms are widely used in multi-user IT systems where it is necessary to restrict access to computing resources. This is certainly true of file systems whereby information needs to be protected against unintended access. User permissions often evolve over time, and changes are often made in an ad hoc manner and do not follow any rigorous process. This is largely due to the fact that the structure of the implemented permissions are often determined by experts during initial system configuration and documentation is rarely created. Furthermore, permissions are often not audited due to the volume of information, the requirement of expert knowledge, and the time required to perform manual analysis. This paper presents a novel, unsupervised technique whereby a statistical analysis technique is developed and applied to detect instances of permission creep. The system (herein refereed to as Creeper) has initially been developed for Microsoft systems; however, it is
     easily extensible and can be applied to other access control systems. Experimental analysis has demonstrated good performance and applicability on synthetic file system permissions with an average accuracy of 96%. Empirical analysis is subsequently performed on five real-world systems where an average accuracy of 98% is established.
   key: 6779355d62d14499bf1e1ef9b5ecc56f
+  page: /publications/creeper-permission-creep/
 - type: Conference Papers
   title: Classifying Ransomware Using Machine Learning Algorithms
   authors:
@@ -1559,6 +1596,7 @@
   abstract: Vulnerability assessment and security configuration of computer systems is heavily dependent on human experts, which are widely attributed as being in short supply. This can result in a system being left insecure because of the lack of easily accessible experience and specialist resources. While performing security tasks, human experts often revert to a system's event logs to establish security information (configuration changes, errors, etc.). However, finding and exploiting knowledge from event logs is a challenging and time-consuming task for non-experts. Hence there is a strong need to provide mechanisms to make the process easier for security experts, as well as providing tools for those with significantly less security expertise. In this paper, we present a novel technique to process security event logs of a system that have been evaluated and configured by a security expert, extract key domain knowledge indicative of human decision making, and automatically apply acquired
     knowledge to previously unseen systems by non-experts to propose security improvements. The proposed solution utilises rule mining algorithms to extract security actions from event log entries. The set of identified rules is represented as a domain action model. The domain model and problem instance generated from a previously unseen system can then be used to produce a plan-of-action, which can be exploited by non-professionals to improve their system's security. Empirical analysis is subsequently performed on 21 event logs, where the acquired domain model and identified plans are discussed in terms of accuracy and performance.
   key: 79ee24d2a97f46f0937bd67de0dfed71
+  page: /publications/expert-knowledge-event-logs/
 - type: Journal Articles
   title: 'TrustVote: Privacy-Preserving Node Ranking in Vehicular Networks'
   authors:
@@ -1630,6 +1668,7 @@
   abstract: Vulnerability assessment and security configuration activities are heavily reliant on expert knowledge. This requirement often results in many systems being left insecure due to a lack of analysis expertise and access to specialist resources. It has long been known that a system’s event logs provide historical information depicting potential security breaches, as well as recording configuration activities. However, identifying and utilising knowledge within the event logs is challenging for the non-expert. In this paper, a novel technique is developed to process security event logs of a computer that has been assessed and configured by a security professional, extract key domain knowledge indicative of their expert decision making, and automatically apply learnt knowledge to previously unseen systems by non-experts. The technique converts event log entries into an object-based model and dynamically extracts associative rules. The rules are further improved in terms of quality
     using a temporal metric to autonomously establish temporal-association rules and acquire a domain model of expert configuration tasks. The acquired domain model and problem instance generated from a previously unseen system can then be used to produce a plan-of-action, which can be exploited by non-professionals to improve their system’s security. Empirical analysis is subsequently performed on 20 event logs, where identified plan traces are discussed in terms of accuracy and performance.
   key: c305b1ac9fd646619b256620c3c5ca0a
+  page: /publications/event-log-rule-mining-planning/
 - type: Books
   title: 'Guide to Vulnerability Analysis for Computer Networks and Systems: An Artificial Intelligence Approach'
   editors:
@@ -1681,6 +1720,7 @@
   abstract: Understanding how to implement file system access control rules within a system is heavily reliant on expert knowledge, both that intrinsic to how a system can be configured as well as how a current configuration is structured. Maintaining the required level of expertise in fast-changing environments, where frequent configuration changes are implemented, can be challenging. Another set of complexities lies in gaining structural understanding of large volumes of permission information. The accuracy of a new addition within a file system access control is essential, as inadvertently assigning rights that result in a higher than necessary level of access can generate unintended vulnerabilities. To address these issues, a novel mechanism is devised to automatically process a system’s event history to determine how previous access control configuration actions have been implemented and then utilise the model for suggesting how to implement new access control rules. Throughout this
     paper, we focus on Microsoft’s New Technology File System permissions (NTFS) access control through processing operating system generated log data. We demonstrate how the novel technique can be utilised to plan for the administrator when assigning new permissions. The plans are then evaluated in terms of their validity as well as the reduction in required expert knowledge.
   key: 5f35ce4b77a64ef0ab62a10f19bec338
+  page: /publications/planning-administrative-tasks/
 - type: Book Chapters
   title: Identifying File Interaction Patterns in Ransomware Behaviour
   authors:
@@ -1733,6 +1773,7 @@
   abstract: The reliance on expert knowledge –required for analysing security logs and performing security audits– has created an unhealthy balance where many computer users are not able to correctly audit their security configurations and react to potential security threats. The decreasing cost of IT and the increasing use of technology in domestic life is exacerbating this problem where small companies and home IT users are not able to afford the price of experts for auditing their systems configuration. In this paper we present GraphBAD, a graph-based analysis tool able to analyse security configurations in order to identify anomalies that could lead to potential security risks. system, which does not require any prior domain knowledge, generates graph-based models from security configuration data and, by analysing such models, is able to propose mitigation plans that can help computer users in increasing the security of their systems. A large experimental analysis, conducted on both
     publicly available (the well-known KDD dataset) and synthetically generated testing sets (file system permissions), demonstrates the ability of GraphBAD in correctly identifying security configurations anomalies and suggesting appropriate mitigation plans.
   key: 559da2f199e146adbc3798d4cf0dee93
+  page: /publications/graphbad-anomaly-detection/
 - type: Journal Articles
   title: Identifying Irregularities in Security Event Logs through an Object-based Chi-squared Test of Independence
   authors:
@@ -1748,6 +1789,7 @@
   abstract: 'A novel technique for identifying irregular event log entries is presented in this paper along with the implementation in a Microsoft Windows-based environment. The motivation behind this research is to identify irregular activity in a system whilst minimising any requirement on expert knowledge, in addition to saving investigative time and computing resources. As the developed solution utilises the standard Microsoft format for event logs, it can work with both live systems, as well as events extracted and stored for off-site analysis. The solution consists of two major steps: first, convert the event logs into objects- based model and second, perform statistical analysis using the Chi-squared (χ2) test of independence and classify mean χ2 values into discrete categories using Jenks natural breaks method. The event logs entries, which failed the test of dependence are considered as irregular events. It is also shown that the proposed solution poses an advantage over primitive
     frequency analysis methods as it uses object relationships among event log entries to determine irregularities for locating anomalous activities. Empirical analysis of the solution is performed using event logs data from 20 machines and shows promising results by correctly identifying irregular events. Further experimental analysis involving the insertion of synthetic irregular events results in an average accuracy of 85%.'
   key: 24414a307f044e8187598a5ab09b2343
+  page: /publications/event-log-chi-squared/
 - type: Technical Reports
   title: 'Rapid Evidence Assessment: Quantifying Online Facilitated Child Sexual Abuse: Report for the Independent Inquiry into Child Sexual Abuse'
   authors:
@@ -1792,6 +1834,7 @@
   url: https://k-cap2017.org/
   abstract: Performing both security vulnerability assessment and configuration processes are heavily reliant on expert knowledge. This requirement often results in many systems being left insecure due to a lack of analysis expertise and access to specialist resources. It has long been known that a system's event log provides historical information depicting potential security threats, as well as recording configuration activities. In this paper, a novel technique is developed that can process security event logs on a computer that has been assessed and configured by a security professional, and autonomously establish causality amongst event log entries to learn performed configuration tasks. This extracted knowledge can then be exploited by non-professionals to plan steps that can improve the security of a previously unseen system
   key: 4551724f16fe4e16b1d0a59026d9dbfe
+  page: /publications/causal-connections-event-logs/
 - type: Journal Articles
   title: 'Cyber Threats Facing Autonomous and Connected Vehicles: Future Challenges'
   authors:
@@ -1873,6 +1916,7 @@
   publisher: MA Healthcare Ltd
   doi: 10.1016/S1353-4858(17)30069-7
   key: 8a5cbab13e9c437c855f82c800445e59
+  page: /publications/access-control-ransomware/
 - type: Conference Papers
   title: On the Exploitation of Automated Planning for Reducing Machine Tools Energy Consumption Between Manufacturing Operations
   authors:
@@ -1959,6 +2003,7 @@
   abstract: 'Every cloud platform has a large number of software components, making it difficult to manage the security of the entire system. This paper discusses the requirement for an intelligent cloud security auditing solution, and an expert system architecture is presented. The solution can identify data confidentiality threats in the OpenStack cloud platform, as well as propose solutions to remove vulnerabilities before an attack occurs. Data confidentiality threats cover a wide range of security risks where attackers usually try to steal/corrupt personal data and are a major concern of users. For this reason, cloud infrastructures need frequent security auditing. The key features of the proposed expert system architecture include: acquisition of information detailing the latest cloud security threats and solutions, the conversion of acquired raw data into usable format, the application of a forward chaining inference algorithm, and the ability for the user to add/modify knowledge,
     which is then utilised to provide feasible solutions in ranked order. These components provide an automated mechanism to generate human-readable audit reports, improving the overall security status without the need for expert knowledge.'
   key: f45da06390564bfb846f00f4f198b6ce
+  page: /publications/cloud-security-auditing/
 - type: Journal Articles
   title: Improved machine tool linear axis calibration through continuous motion data capture
   authors:
@@ -2022,6 +2067,7 @@
   abstract: Technology specific expert knowledge is often required to analyse security configurations and determine potential vulnerabilities, but it becomes difficult when it is a new technology such as Fog computing. Furthermore, additional knowledge is also required regarding how the security configuration has been constructed in respect to an organisation's security policies. Traditionally, organisations will often manage their access control permissions relative to their employees needs, posing challenges to administrators. This problem is even exacerbated in Fog computing systems where security configurations are implemented on a large amount of devices at the edges of Internet, and the administrators are required to retain adequate knowledge on how to perform complex administrative tasks. In this paper, a novel approach of translating object-based security configurations in to a graph model is presented. A technique is then developed to autonomously identify vulnerabilities and perform
     security auditing of large systems without the need for expert knowledge. Throughout the paper, access control configuration data is used as a case study, and empirical analysis is performed on synthetically generated access control permissions.
   key: a94bc47d36f64729acdab4ad5b5a3b01
+  page: /publications/security-auditing-fog/
 - type: Journal Articles
   title: Identification of irregularities and allocation suggestion of relative file system permissions
   authors:
@@ -2037,6 +2083,7 @@
   abstract: It is well established that file system permissions in large, multi-user environments can be audited to identify vulnerabilities with respect to what is regarded as standard practice. For example, identifying that a user has an elevated level of access to a system directory which is unnecessary and introduces a vulnerability. Similarly, the allocation of new file system permissions can be assigned following the same standard practices. On the contrary, and less well established, is the identification of potential vulnerabilities as well as the implementation of new permissions with respect to a system's current access control implementation. Such tasks are heavily reliant on expert interpretation. For example, the assigned relationship between users and groups, directories and their parents, and the allocation of permissions on file system resources all need to be carefully considered. This paper presents the novel use of statistical analysis to establish independence and homogeneity
     in allocated file system permissions. This independence can be interpreted as potential anomalies in a system's implementation of access control. The paper then presents the use of instance-based learning to suggest the allocation of new permissions conforming to a system's current implementation structure. Following this, both of the presented techniques are then included in a tool for interacting with Microsoft's New Technology File System (NTFS) permissions. This involves experimental analysis on six different NTFS directory structures within different organisations. The effectiveness of the developed technique is then established through analysing the true positive and true negative values. The presented results demonstrate the potential of the proposed techniques for overcoming complexities with real-world file system administration.
   key: cfccd297a2d64d969135c07435d2eb44
+  page: /publications/file-system-permission-irregularities/
 - type: Journal Articles
   title: Auditing file system permissions using association rule mining
   authors:
@@ -2053,6 +2100,7 @@
   abstract: Identifying irregular file system permissions in large, multi-user systems is challenging due to the complexity of gaining structural understanding from large volumes of permission information. This challenge is exacerbated when file systems permissions are allocated in an ad-hoc manner when new access rights are required, and when access rights become redundant as users change job roles or terminate employment. These factors make it challenging to identify what can be classed as an irregular file system permission, as well as identifying if they are irregular and exposing a vulnerability. The current way of finding such irregularities is by performing an exhaustive audit of the permission distribution; however, this requires expert knowledge and a significant amount of time. In this paper a novel method of modelling file system permissions which can be used by association rule mining techniques to identify irregular permissions is presented. This results in the creation of object-centric
     model as a by-product. This technique is then implemented and tested on Microsoft's New Technology File System permissions (NTFS). Empirical observations are derived by making comparisons with expert knowledge to determine the effectiveness of the proposed technique on five diverse real-world directory structures extracted from different organisations. The results demonstrate that the technique is able to correctly identify irregularities with an average accuracy rate of 91%, minimising the reliance on expert knowledge. Experiments are also performed on synthetic directory structures which demonstrate an accuracy rate of 95% when the number of irregular permissions constitutes 1% of the total number. This is a significant contribution as it creates the possibility of identifying vulnerabilities without prior knowledge of how to file systems permissions are implemented within a directory structure.
   key: c0ccc2578c1f4e2aa05d54f0adfad946
+  page: /publications/auditing-file-system-permissions/
 - type: Conference Papers
   title: 'Planning Machine Activity Between Manufacturing Operations: Maintaining Accuracy While Reducing Energy Consumption'
   authors:
@@ -2205,6 +2253,7 @@
   doi: 10.14569/IJACSA.2013.040635
   abstract: Administrating and monitoring New Technology File System (NTFS) permissions can be a cumbersome and convoluted task. In today's data rich world there has never been a more important time to ensure that data is secured against unwanted access. This paper identifies the essential and fundamental requirements of access control, highlighting the main causes of their misconfiguration within the NTFS. In response, a number of features are identified and an efficient, informative and intuitive software-based solution is proposed for examining file system permissions. In the first year that the software has been made freely available it has been downloaded and installed by over four thousand users
   key: 4c7e8d177ff14b319abe3be70c2629b8
+  page: /publications/analysing-ntfs-permissions/
 - type: Journal Articles
   title: The role of measurement and modelling of machine tools in improving product quality
   authors:
