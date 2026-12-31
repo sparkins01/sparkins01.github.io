@@ -253,3 +253,18 @@
   - Lukáš Chrpa
   venue: Scheduling and Planning Applications woRKshop (SPARK)
   year: 2020
+
+- type: Preprints
+  title: Transferability of Security Models, Controls, and Governance for Hybrid Quantum Computers
+  authors:
+  - Simon Parkinson
+  - Paloma Liu
+  - Masoud Ghalaii
+  - Tooska Dargahi
+  - Saad Khan
+  - Mohammed Al-Mhiqani
+  venue: Preprint
+  year: 2026
+  month: 12
+  page: /publications/hybrid-quantum-security/
+  abstract: 'Research on quantum computer security has advanced rapidly and largely from the bottom up, whereby attacks are demonstrated against specific hardware, and targeted countermeasures are proposed in response. Although attack taxonomies inform defence, organisations operationalise security through models, technical controls, and governance processes. Whether these remain meaningful for quantum computers has not been examined systematically. In this article, we assess the security measures for hybrid quantum-classical systems in which a small quantum processor is driven by an extensive classical infrastructure. In total, 17 elements are examined, organised in six levels that cover security principles, formal models, technical enforcement, operational processes, assurance mechanisms, and governance instruments. For each security objective, we report the classical implementation, the quantum-specific difficulty, the available substitutes, the evidence confidence, and the scope. The assessment finds that controls directed at the classical software stack generally transfer. Controls on the classical control electronics transfer with modification, as the leakage they must contain encodes information about the quantum circuit. In contrast, controls acting on quantum resources often require a redesign or new forms of assurance. In several areas, including access-control semantics, execution accountability, and certification, there is a lack of mature operational mechanisms in the literature. Some conventional realisations, including static pulse-level baselining and object-separable information-flow reasoning, rely on assumptions that do not hold unchanged in the quantum setting. However, no element is shown to be impossible to achieve, and quantum-specific evidence and certification are identified as the most urgent research needs.'
