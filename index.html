@@ -44,12 +44,13 @@ title: About
 
 {% comment %} Preprints are left out: a featured paper appears here once its status is no longer "Preprint". {% endcomment %}
 {% assign featured = site.pages | where: "featured", true | where_exp: "f", "f.status != 'Preprint'" | sort: "featured_order" %}
+{% assign months = ",January,February,March,April,May,June,July,August,September,October,November,December" | split: "," %}
 {% if featured.size > 0 %}
 <section class="featured-papers" aria-label="New papers">
   <p class="featured-label">New papers</p>
   <ul>
   {% for f in featured %}
-    <li><a href="{{ f.url | relative_url }}">{{ f.title }}</a><span class="featured-meta">{{ f.status | default: "Preprint" }}{% if f.repository %}, {{ f.repository }}{% endif %}, {{ f.online_date | date: "%B %Y" }}</span></li>
+    <li><a href="{{ f.url | relative_url }}">{{ f.title }}</a><span class="featured-meta"><em>{{ f.venue | escape }}</em>, {% if f.month %}{{ months[f.month] }} {% endif %}{{ f.year }}</span></li>
   {% endfor %}
   </ul>
 </section>

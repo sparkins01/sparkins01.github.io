@@ -1,5 +1,6 @@
 # Licences (checked against Crossref, arXiv or the journal, December 2026) and abstracts
 # missing from the Pure export. Read by scripts/make_paper_pages.py.
+# featured_order puts a paper under "New papers" on the About page, in that order.
 over-entitlement-fuzzy-logic:
   licence: CC BY 4.0
   pdf_note: The PDF is the authors' manuscript. The published version is available from the DOI.
@@ -25,8 +26,10 @@ context-based-event-log-forensics:
 event-log-correlation-multi-step:
   licence: CC BY 4.0
 graph-based-multi-step-attacks:
+  featured_order: 3
   licence: CC BY 4.0
 reproducibility-event-log-research:
+  featured_order: 1
   licence: CC BY 4.0
   pdf_note: The PDF is the authors' manuscript. The published version is available from the DOI.
 multi-step-attack-review:
@@ -62,3 +65,5 @@ access-control-ransomware:
   pdf_note: The PDF is the authors' manuscript. The published version is available from the DOI.
 file-system-permission-irregularities:
   pdf_note: The PDF is the authors' manuscript. The published version is available from the DOI.
+adg-mae-face-anti-spoofing:
+  featured_order: 2
