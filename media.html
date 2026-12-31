@@ -16,5 +16,5 @@ permalink: /media/
 
 <h2>Knowledge exchange and community engagement</h2>
 <ul class="cv-list">
-{% for x in m.engagement %}<li><strong>{{ x.role }}</strong>, {{ x.detail }}, {{ x.years }}.</li>
+{% for x in m.engagement %}<li><strong>{{ x.role }}</strong>, {{ x.detail }}, {{ x.years }}.{% if x.description %} {{ x.description }}{% endif %}</li>
 {% endfor %}</ul>

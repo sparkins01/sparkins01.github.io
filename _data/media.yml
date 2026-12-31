@@ -66,9 +66,6 @@ talks:
   - year: "2025"
     role: Invited Speaker
     event: 5th International Conference on Computer Communication and Artificial Intelligence, Haikou, China
-  - year: 2023–2024
-    role: Home Office Deployment
-    event: Advanced Voice Matching for Investigative Purposes, delivered to Ukrainian delegates
   - year: "2022"
     role: Keynote
     event: Arab International Cybersecurity Conference and Exhibition, Bahrain
@@ -92,6 +89,10 @@ talks:
     event: Yorkshire Cyber Security Cluster, Huddersfield
 
 engagement:
+  - years: 2024–2025
+    role: Course Developer and Trainer
+    detail: Home Office Ukraine Police Training Programme
+    description: Led the development of specialist software and delivered training on advanced voice recognition for Ukrainian police, supporting the investigation of war crimes.
   - years: 2019–2022
     role: Support Academic
     detail: "ValueChain KTP: Machine Learning in Supply Chain Analysis"
