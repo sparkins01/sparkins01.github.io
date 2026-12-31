@@ -42,7 +42,8 @@ title: About
   {% endif %}
 {% endfor %}
 
-{% assign featured = site.pages | where: "featured", true | sort: "featured_order" %}
+{% comment %} Preprints are left out: a featured paper appears here once its status is no longer "Preprint". {% endcomment %}
+{% assign featured = site.pages | where: "featured", true | where_exp: "f", "f.status != 'Preprint'" | sort: "featured_order" %}
 {% if featured.size > 0 %}
 <section class="featured-papers" aria-label="New papers">
   <p class="featured-label">New papers</p>
